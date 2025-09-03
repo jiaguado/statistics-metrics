@@ -1,0 +1,66 @@
+Category,Metric,Value,Unit,Status
+Summary,Total Active Users,8759,users,current
+Summary,Daily Active Users (avg),156,users,average
+Summary,Weekly Active Users,892,users,current
+Summary,MFA Adoption Rate,2.5%,percentage,needs_improvement
+Summary,Daily Queries (avg),1247,queries,current
+Summary,Weekly Queries (avg),8729,queries,current
+Summary,Avg Query Response Time,423,milliseconds,current
+Summary,Total Rules Configured,19,rules,current
+Summary,Active Alerts,325,alerts,review_needed
+Summary,Total Dashboards,184,dashboards,current
+Summary,Integration Instances,25,instances,current
+Summary,Integration Success Rate,78.0%,percentage,needs_improvement
+Summary,Daily Data Ingestion,2.7,GB,current
+Summary,System Health Score,87.0%,percentage,good
+,,,,
+User Activity,Users with MFA Enabled,221,users,current
+User Activity,Users without MFA,8537,users,risk
+User Activity,Admin Users,245,users,current
+User Activity,Service Accounts,89,accounts,current
+User Activity,Unified Identities,143071,identities,current
+User Activity,Users Logged in Last 24h,156,users,current
+User Activity,Users Logged in Last 7d,892,users,current
+User Activity,Users Logged in Last 30d,2341,users,current
+,,,,
+Rules & Alerts,Rules Executed Last 24h,47,executions,current
+Rules & Alerts,Rules - Thirty Minutes,2,rules,current
+Rules & Alerts,Rules - One Hour,3,rules,current
+Rules & Alerts,Rules - One Day,12,rules,current
+Rules & Alerts,Rules - One Week,1,rules,current
+Rules & Alerts,Rules - Disabled,1,rules,current
+Rules & Alerts,Critical Alerts,89,alerts,high_priority
+Rules & Alerts,High Priority Alerts,127,alerts,high_priority
+Rules & Alerts,Medium Priority Alerts,67,alerts,medium_priority
+Rules & Alerts,Info Alerts,42,alerts,low_priority
+,,,,
+Integrations,Jobs Last 24h,15,jobs,current
+Integrations,Jobs Last 7d,50,jobs,current
+Integrations,Jobs Completed,32,jobs,success
+Integrations,Jobs Completed with Errors,11,jobs,warning
+Integrations,Jobs Failed,5,jobs,error
+Integrations,Jobs Running,2,jobs,current
+Integrations,Avg Job Duration,8.3,minutes,current
+,,,,
+Dashboards,J1 Managed Dashboards,25,dashboards,current
+Dashboards,Custom Dashboards,159,dashboards,current
+Dashboards,Total Widgets,1247,widgets,current
+Dashboards,Avg Widgets per Dashboard,6.8,widgets,current
+Dashboards,Dashboards Updated Last 30d,89,dashboards,current
+,,,,
+Data Overview,Total Entities,1023456,entities,current
+Data Overview,New Entities Last 24h,2847,entities,current
+Data Overview,Updated Entities Last 24h,8923,entities,current
+Data Overview,Deleted Entities Last 24h,156,entities,current
+Data Overview,Total Storage,45.7,GB,current
+Data Overview,Avg Daily Growth,0.8,GB,current
+Data Overview,Entities Updated Last Hour,892,entities,current
+Data Overview,Stale Entities (7d+),2341,entities,warning
+,,,,
+API Usage,Monthly Avg Queries,37284,queries,current
+API Usage,Complex Queries Daily,89,queries,current
+API Usage,Failed Queries Daily,12,queries,normal
+,,,,
+Recommendations,Issue,Priority,Description,Impact
+Recommendations,Improve MFA Adoption,High,Only 2.5% of users have MFA enabled. Consider implementing mandatory MFA policies.,8537 users without MFA
+Recommendations,Optimize Alert Rules,Medium,High number of active alerts (325) may indicate alert fatigue. Review and tune rule thresholds.,325 active alerts

@@ -1,0 +1,180 @@
+{
+  "generated_at": "2025-07-23T17:23:42.934357",
+  "summary": {
+    "total_active_users": 8759,
+    "daily_active_users_avg": 156,
+    "weekly_active_users": 892,
+    "daily_queries_avg": 1247,
+    "weekly_queries_avg": 8729,
+    "total_rules": 19,
+    "active_alerts": 325,
+    "total_dashboards": 184,
+    "integration_instances": 25,
+    "daily_data_ingestion_gb": 2.7,
+    "system_health_score": 0.87,
+    "mfa_adoption_rate": 0.025,
+    "integration_success_rate": 0.78,
+    "avg_query_response_time_ms": 423
+  },
+  "user_activity": {
+    "total_active_users": 8759,
+    "users_logged_in_last_24h": 156,
+    "users_logged_in_last_7d": 892,
+    "users_logged_in_last_30d": 2341,
+    "users_with_mfa_enabled": 221,
+    "users_without_mfa": 8537,
+    "admin_users": 245,
+    "service_accounts": 89,
+    "unified_identities": 143071
+  },
+  "rules_and_alerts": {
+    "total_rules_configured": 19,
+    "active_alerts": 325,
+    "rules_executed_last_24h": 47,
+    "rules_by_polling_interval": {
+      "THIRTY_MINUTES": 2,
+      "ONE_HOUR": 3,
+      "ONE_DAY": 12,
+      "ONE_WEEK": 1,
+      "DISABLED": 1
+    },
+    "alert_levels": {
+      "CRITICAL": 89,
+      "HIGH": 127,
+      "MEDIUM": 67,
+      "INFO": 42
+    },
+    "top_triggered_rules": [
+      "FedRAMP AT-2: Security Awareness Training Compliance",
+      "users-no-mfa",
+      "s3-bucket-logging-enabled",
+      "Hosts without Crowdstrike",
+      "Recently Updated Devices"
+    ],
+    "rules_with_actions": {
+      "email_notifications": 15,
+      "slack_notifications": 8,
+      "jira_tickets": 12,
+      "tag_entities": 6
+    }
+  },
+  "integrations": {
+    "total_integration_instances": 25,
+    "integration_jobs_last_24h": 15,
+    "integration_jobs_last_7d": 50,
+    "job_success_rate": 0.78,
+    "top_integrations_by_usage": {
+      "Jira": 12,
+      "JupiterOne": 8,
+      "Slack": 7,
+      "Google Workspace": 4,
+      "Microsoft 365": 3,
+      "AWS": 6,
+      "PagerDuty": 2
+    },
+    "job_statuses": {
+      "COMPLETED": 32,
+      "COMPLETED_WITH_ERRORS": 11,
+      "CONFIGURATION_FAILURE": 5,
+      "RUNNING": 2
+    },
+    "avg_job_duration_minutes": 8.3,
+    "data_ingestion_volume_daily_gb": 2.7
+  },
+  "dashboards": {
+    "total_dashboards": 184,
+    "j1_managed_dashboards": 25,
+    "custom_dashboards": 159,
+    "dashboards_by_category": {
+      "FAVORITE": 18,
+      "CLOUD_POSTURE": 12,
+      "USERS_ACCESS": 8,
+      "VULNERABILITY_MANAGEMENT": 6,
+      "INCIDENT_RESPONSE": 5,
+      "ASSETS_ATTACK_SURFACE": 7,
+      "SDLC_DEVSECOPS": 4,
+      "CCM": 3,
+      "DATA_PROTECTION_PRIVACY": 3,
+      "J1 Cookbook": 15,
+      "SOFTWARE_SUPPLY_CHAIN": 2
+    },
+    "most_viewed_dashboards": [
+      "High Risk Assets",
+      "Vulnerability Reporting",
+      "AWS Resources",
+      "User Access",
+      "Device Management"
+    ],
+    "dashboard_widgets_total": 1247,
+    "avg_widgets_per_dashboard": 6.8,
+    "dashboards_updated_last_30d": 89
+  },
+  "data_overview": {
+    "total_entities": 1023456,
+    "entities_by_class": {
+      "Finding": 332077,
+      "UnifiedFinding": 276836,
+      "User": 144828,
+      "UnifiedIdentity": 143071,
+      "Image": 44672,
+      "Resource": 44166,
+      "Vulnerability": 24264,
+      "Issue": 12157,
+      "Requirement": 6665,
+      "CodeModule": 5310
+    },
+    "data_ingestion_last_24h": {
+      "new_entities": 2847,
+      "updated_entities": 8923,
+      "deleted_entities": 156
+    },
+    "storage_metrics": {
+      "total_storage_gb": 45.7,
+      "avg_daily_growth_gb": 0.8,
+      "retention_period_days": 365
+    },
+    "data_freshness": {
+      "entities_updated_last_hour": 892,
+      "entities_updated_last_24h": 12847,
+      "stale_entities_7d_plus": 2341
+    }
+  },
+  "api_usage": {
+    "daily_avg_queries": 1247,
+    "weekly_avg_queries": 8729,
+    "monthly_avg_queries": 37284,
+    "top_query_types": {
+      "FIND User": 2847,
+      "FIND Host": 1923,
+      "FIND DataStore": 1456,
+      "FIND Finding": 3201,
+      "FIND UnifiedDevice": 987
+    },
+    "peak_usage_hours": {
+      "09:00-10:00": 234,
+      "10:00-11:00": 298,
+      "11:00-12:00": 276,
+      "14:00-15:00": 189,
+      "15:00-16:00": 203
+    },
+    "avg_query_duration_ms": 423,
+    "complex_queries_daily": 89,
+    "failed_queries_daily": 12
+  },
+  "recommendations": [
+    {
+      "category": "Security",
+      "priority": "High",
+      "title": "Improve MFA Adoption",
+      "description": "Only 2.5% of users have MFA enabled. Consider implementing mandatory MFA policies.",
+      "metric": "8537 users without MFA"
+    },
+    {
+      "category": "Operations",
+      "priority": "Medium",
+      "title": "Optimize Alert Rules",
+      "description": "High number of active alerts (325) may indicate alert fatigue. Review and tune rule thresholds.",
+      "metric": "325 active alerts"
+    }
+  ]
+}

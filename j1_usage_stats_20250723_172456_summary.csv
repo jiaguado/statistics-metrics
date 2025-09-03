@@ -1,0 +1,13 @@
+Metric,Value,Category
+connection_test,True,system
+active_users,8759,user_activity
+mfa_users,221,user_activity
+admin_users,245,user_activity
+recent_logins,156,user_activity
+unified_identities,143071,user_activity
+service_accounts,89,user_activity
+total_rules,19,rules_alerts
+total_active_alerts,325,rules_alerts
+integration_success_rate,0.86,integrations
+total_dashboards,184,dashboards
+total_entities,1023456,data

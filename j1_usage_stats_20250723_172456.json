@@ -1,0 +1,143 @@
+{
+  "generated_at": "2025-07-23T17:24:56.021785",
+  "account_info": {
+    "connected": true,
+    "account": {
+      "accountId": "j1dev",
+      "name": "J1 Demo"
+    }
+  },
+  "summary": {},
+  "user_activity": {
+    "active_users": 8759,
+    "mfa_users": 221,
+    "admin_users": 245,
+    "recent_logins": 156,
+    "unified_identities": 143071,
+    "service_accounts": 89,
+    "mfa_adoption_rate": 0.02523119077520265,
+    "admin_percentage": 0.027971229592419225,
+    "daily_active_rate": 0.017810252311907752
+  },
+  "rules_and_alerts": {
+    "total_rules": 19,
+    "rules_by_interval": {
+      "THIRTY_MINUTES": 2,
+      "ONE_HOUR": 3,
+      "ONE_DAY": 12,
+      "ONE_WEEK": 1,
+      "DISABLED": 1
+    },
+    "total_active_alerts": 325,
+    "alerts_by_level": {
+      "CRITICAL": 89,
+      "HIGH": 127,
+      "MEDIUM": 67,
+      "INFO": 42
+    },
+    "alert_to_rule_ratio": 17.105263157894736,
+    "critical_alert_percentage": 0.27384615384615385
+  },
+  "integrations": {
+    "jobs_last_7d": 50,
+    "job_statuses": {
+      "COMPLETED": 32,
+      "COMPLETED_WITH_ERRORS": 11,
+      "CONFIGURATION_FAILURE": 5,
+      "RUNNING": 2
+    },
+    "top_integrations": {
+      "Jira": 12,
+      "JupiterOne": 8,
+      "Slack": 7,
+      "Google Workspace": 4,
+      "Microsoft 365": 3
+    },
+    "success_rate": 0.86,
+    "failure_rate": 0.1,
+    "avg_jobs_per_day": 7.142857142857143
+  },
+  "dashboards": {
+    "total_dashboards": 184,
+    "j1_managed_dashboards": 25,
+    "custom_dashboards": 159,
+    "categories": {
+      "FAVORITE": 18,
+      "CLOUD_POSTURE": 12,
+      "USERS_ACCESS": 8,
+      "VULNERABILITY_MANAGEMENT": 6,
+      "INCIDENT_RESPONSE": 5
+    },
+    "custom_dashboard_percentage": 0.8641304347826086,
+    "avg_dashboards_per_category": 36.8
+  },
+  "data_overview": {
+    "total_entities": 1023456,
+    "entities_by_class": {
+      "Finding": 332077,
+      "UnifiedFinding": 276836,
+      "User": 144828,
+      "UnifiedIdentity": 143071,
+      "Image": 44672,
+      "Resource": 44166,
+      "Vulnerability": 24264
+    },
+    "growth_metrics": {
+      "entities_added_last_24h": 2847,
+      "entities_updated_last_24h": 8923,
+      "entities_deleted_last_24h": 156
+    },
+    "daily_growth_rate": 0.002781751242847763,
+    "update_rate": 0.008718498890035332
+  },
+  "api_usage": {},
+  "historical_trends": {},
+  "anomalies": [
+    {
+      "type": "security_risk",
+      "severity": "HIGH",
+      "title": "Low MFA Adoption Rate",
+      "description": "Only 2.5% of users have MFA enabled",
+      "value": 0.02523119077520265,
+      "threshold": 0.8,
+      "recommendation": "Implement mandatory MFA policies"
+    },
+    {
+      "type": "operational_issue",
+      "severity": "MEDIUM",
+      "title": "High Alert Volume",
+      "description": "325 active alerts may indicate alert fatigue",
+      "value": 325,
+      "threshold": 200,
+      "recommendation": "Review and tune alert rules"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Security",
+      "priority": "High",
+      "title": "Improve MFA Adoption",
+      "description": "Increase MFA adoption from 2.5% to at least 80%",
+      "actions": [
+        "Implement mandatory MFA policy",
+        "Provide MFA setup training",
+        "Create MFA compliance dashboard",
+        "Set up MFA adoption alerts"
+      ],
+      "estimated_impact": "Significantly reduces account compromise risk"
+    },
+    {
+      "category": "Operations",
+      "priority": "Medium",
+      "title": "Optimize Alert Rules",
+      "description": "Alert-to-rule ratio of 17.1 suggests alert fatigue",
+      "actions": [
+        "Review high-volume alert rules",
+        "Adjust alert thresholds",
+        "Consolidate related alerts",
+        "Implement alert suppression logic"
+      ],
+      "estimated_impact": "Improves incident response effectiveness"
+    }
+  ]
+}
